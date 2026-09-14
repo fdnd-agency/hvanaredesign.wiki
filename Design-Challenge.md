@@ -1,0 +1,35 @@
+# HvanA
+Opdrachtgever: Paul Disco
+
+...
+
+**Design challenge: verbeter toegankelijkheid, responsiveness en performance van de HvanA website**
+
+
+
+## Resources
+
+### Design
+
+[Design Rationale](...)  
+[Figma design](...)  
+
+### Content 
+
+
+
+## Studentenwerk
+
+**Semester 1 - Static Web**
+
+| Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
+| :----- | :----- | :----- | :----- | :----- |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+| ... | [Sprint 2](...) | ... | ... | ... |
+
