@@ -1,4 +1,4 @@
-# HvanA
+# HvanA redesign
 Opdrachtgever: Paul Disco
 
 ...
