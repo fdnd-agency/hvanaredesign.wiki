@@ -11,10 +11,10 @@ Opdrachtgever: Paul Disco
 
 ### Design
 
-[Design Rationale](...)  
-[Figma design](...)  
+Zie [hvana.nl](https://hvana.nl/)
 
 ### Content 
+[Wordpress API](https://hvana.nl/wp-json)
 
 
 
