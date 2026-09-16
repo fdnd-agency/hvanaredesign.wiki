@@ -5,7 +5,10 @@ Opdrachtgever: Paul Disco
 
 **Design challenge: verbeter de toegankelijkheid, responsiveness en performance van de HvanA website**
 
-
+## Feature wishlist
+* Zoeken / filteren
+* Favorites
+* Reactie formulier
 
 ## Resources
 
