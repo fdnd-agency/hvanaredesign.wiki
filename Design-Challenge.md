@@ -29,12 +29,12 @@ Zie [hvana.nl](https://hvana.nl/)
 
 | Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
+| Beyza | [Sprint 2](https://github.com/beyzaarkan/the-client-website) | ... | ... | ... |
+| Jesper | [Sprint 2](https://github.com/JesperKoning1/the-client-website) | ... | ... | ... |
+| Justin | [Sprint 2](https://github.com/justinverbon1234/the-client-website) | ... | ... | ... |
+| Loïs | [Sprint 2](https://github.com/loisaantjes/the-client-website) | ... | ... | ... |
+| Marian | [Sprint 2](https://github.com/Mariancjverhoof/the-client-website) | ... | ... | ... |
+| Miriale | [Sprint 2](https://github.com/m1riale/the-client-website) | ... | ... | ... |
+| Rayhanna | [Sprint 2](https://github.com/rayhana7/the-client-website) | ... | ... | ... |
+| Kennie | [Sprint 2](https://github.com/yeboahk4/the-client-website) | ... | ... | ... |
 
